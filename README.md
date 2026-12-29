@@ -25,3 +25,10 @@ Try the application here:
 - Scikit-learn
 - Streamlit
 - Joblib
+
+
+## 🚀 Live Demo
+
+Try my Credit Card Fraud Detection application:
+
+[**Open Live Demo**](https://credit-card-fraud-detection-ml-project-2026.streamlit.app/)
